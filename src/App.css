@@ -1,0 +1,9 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Montserrat', sans-serif;
+  font-size:18px;
+  
+}
+.card {
+  border-radius: 0.75rem;
+}
